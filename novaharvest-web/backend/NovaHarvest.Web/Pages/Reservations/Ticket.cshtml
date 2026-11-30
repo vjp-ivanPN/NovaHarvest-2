@@ -1,0 +1,24 @@
+@page "/ticket"
+@{
+    Layout = null;
+    string reservation = "RES-0001";
+    string product = "Cereza Picota";
+    int kilos = 20;
+    string pickup = "Cooperativa del Valle del Jerte";
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Justificante de reserva</title>
+    <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+    <h1>Justificante de reserva</h1>
+    <p>Reserva: @reservation</p>
+    <p>Producto: @product</p>
+    <p>Kilos: @kilos</p>
+    <p>Recogida: @pickup</p>
+    <p>Generado el @DateTime.Now.ToString("dd/MM/yyyy HH:mm")</p>
+</body>
+</html>
